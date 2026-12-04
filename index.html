@@ -12,115 +12,91 @@
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-@font-face{font-family:Manrope;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/manrope-latin-300-normal.woff2) format('woff2')}
-@font-face{font-family:Manrope;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/manrope-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:Manrope;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/manrope-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:Manrope;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/manrope-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:Fraunces;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/fraunces-latin-300-normal.woff2) format('woff2')}
-@font-face{font-family:Fraunces;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/fraunces-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/caveat-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito Sans';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/nunito-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito Sans';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/nunito-sans-latin-600-normal.woff2) format('woff2')}
 body{margin:0}*{box-sizing:border-box}html{scroll-behavior:smooth}
-a{color:#2A2223}a:hover{color:#B9676D}
-@media (max-width:640px){h1{font-size:46px!important}h2{font-size:34px!important}#haendler>div{padding:40px 28px!important}section,header,footer>div{padding-left:20px!important;padding-right:20px!important}img[alt="Goldene Kette und Ohrstecker im Sand"]{height:420px!important}#kollektion>div:last-child{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
+a{color:#8E4A50}a:hover{color:#6B3338}
+@media (max-width:640px){h1{font-size:36px!important}h2{font-size:32px!important}section>div,header,section{padding-left:20px!important;padding-right:20px!important}#haendler>div{padding:40px 22px!important}}
 </style>
 </head>
 <body>
-<div style="background: #FBF7F6; color: #2A2223; font-family: Manrope, system-ui, sans-serif; min-height: 100vh; min-height: 100dvh">
+<div style="background: #FDF5F2; color: #3B2F30; font-family: 'Nunito Sans', system-ui, sans-serif; min-height: 100vh; min-height: 100dvh">
 
-<header style="max-width: 1240px; margin: 0 auto; padding: 24px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<img src="img/logo.jpg" alt="Ruby &amp; me" style="width: 64px; height: 64px; border-radius: 12px; object-fit: cover">
-<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px; letter-spacing: 0.04em">
-<a href="#kollektion" style="text-decoration: none">Kollektion</a>
-<a href="#laeden" style="text-decoration: none">Läden</a>
-<a href="#ueber" style="text-decoration: none">Über uns</a>
-<a href="#haendler" style="text-decoration: none">Für Läden</a>
-<a href="https://www.instagram.com/rubyandme.jewelry" style="text-decoration: none; font-weight: 600">Instagram ↗</a>
-</nav>
+<section style="background: linear-gradient(135deg, #EB9AA0 0%, #F2B1B1 55%, #F8CAC4 100%); color: #FFFFFF">
+<header style="max-width: 1100px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; font-size: 15px">
+<a href="#kollektion" style="text-decoration: none; color: #FFFFFF">Schmuck</a>
+<a href="#laeden" style="text-decoration: none; color: #FFFFFF">Wo du ihn findest</a>
+<a href="#ich" style="text-decoration: none; color: #FFFFFF">Über mich</a>
+<a href="#haendler" style="text-decoration: none; color: #FFFFFF">Für Läden</a>
+<a href="https://www.instagram.com/rubyandme.jewelry" style="text-decoration: none; color: #FFFFFF">Instagram</a>
 </header>
-
-<section style="max-width: 1240px; margin: 0 auto; padding: 48px 40px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-<div style="flex: 1 1 460px; min-width: 0">
-<p style="margin: 0 0 20px; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #9A5A60">Schmuck aus Edelstahl · silber &amp; gold</p>
-<h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 72px; line-height: 1.05; letter-spacing: -0.02em">Schmuck, den du in der Hand halten willst.</h1>
-<p style="margin: 28px 0 0; font-size: 18px; line-height: 1.6; max-width: 480px; color: #5B4F50">Ruby &amp; me findest du nicht im Netz, sondern in ausgewählten Läden. Komm vorbei, probier an und finde dein Lieblingsstück.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px">
-<a href="#laeden" style="background: #2A2223; color: #FBF7F6; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-size: 15px; font-weight: 500">Laden in deiner Nähe finden</a>
-<a href="https://www.instagram.com/rubyandme.jewelry" style="border: 1px solid #2A2223; text-decoration: none; padding: 15px 28px; border-radius: 999px; font-size: 15px; font-weight: 500">@rubyandme.jewelry</a>
-</div>
-</div>
-<img src="img/hero.jpg" alt="Goldene Kette und Ohrstecker im Sand" style="flex: 1 1 440px; min-width: 0; height: 600px; border-radius: 24px; object-fit: cover; display: block">
-</section>
-
-<section id="kollektion" style="max-width: 1240px; margin: 0 auto; padding: 0 40px 112px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 32px">
-<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 44px">Die Kollektion</h2>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B4F50; max-width: 520px">Ketten, Ohrringe, Armbänder, Ringe und Sets aus Edelstahl, versilbert oder vergoldet. Hier kannst du schauen, kaufen kannst du im Laden.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px">
-<div><img loading="lazy" src="img/kette.jpg" alt="Goldene Kette mit Meeresanhänger" style="width: 100%; aspect-ratio: 4 / 5; border-radius: 16px; object-fit: cover; display: block"><p style="margin: 14px 0 0; font-size: 15px">Ketten</p></div>
-<div><img loading="lazy" src="img/ohrringe.jpg" alt="Silberne Creolen mit Muschel und Perle" style="width: 100%; aspect-ratio: 4 / 5; border-radius: 16px; object-fit: cover; display: block"><p style="margin: 14px 0 0; font-size: 15px">Ohrringe</p></div>
-<div><img loading="lazy" src="img/ring.jpg" alt="Goldener Ring mit bunter Schrift" style="width: 100%; aspect-ratio: 4 / 5; border-radius: 16px; object-fit: cover; display: block"><p style="margin: 14px 0 0; font-size: 15px">Ringe</p></div>
-<div><img loading="lazy" src="img/set.jpg" alt="Silbernes Set aus Kette und Ohrsteckern" style="width: 100%; aspect-ratio: 4 / 5; border-radius: 16px; object-fit: cover; display: block"><p style="margin: 14px 0 0; font-size: 15px">Sets</p></div>
+<div style="max-width: 1100px; margin: 0 auto; padding: 72px 32px 120px; text-align: center">
+<img src="img/logo_white.png" alt="Ruby &amp; me" style="width: 100%; max-width: 640px; display: block; margin: 0 auto">
+<p style="margin: 48px 0 0; font-family: Caveat, cursive; font-size: 36px; color: #FFFFFF">Schön, dass du da bist.</p>
+<h1 style="margin: 8px auto 0; max-width: 720px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 48px; line-height: 1.2; color: #FFFFFF">Schmuck mit Herz, zu finden in kleinen Läden, nicht im Onlineshop.</h1>
+<a href="#laeden" style="display: inline-block; margin-top: 36px; background: #FFFFFF; color: #A9545B; text-decoration: none; padding: 16px 32px; border-radius: 999px; font-size: 16px; font-weight: 600">Wo finde ich Ruby &amp; me?</a>
 </div>
 </section>
 
-<!-- Kundenfotos: freischalten, sobald echte Fotos + Zitate da sind (hidden entfernen) -->
-<section hidden id="kunden" style="max-width: 1240px; margin: 0 auto; padding: 0 40px 112px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 32px">
-<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 44px">Ruby &amp; me an euch</h2>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B4F50; max-width: 460px">So tragt ihr euren Schmuck. Danke, dass wir eure Bilder zeigen dürfen.</p>
+<section id="ich" style="background: #FFFFFF">
+<div style="max-width: 1100px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center">
+<div style="background: #FFFFFF; padding: 16px 16px 56px; box-shadow: 0 12px 36px rgba(59, 47, 48, 0.14); transform: rotate(-3deg); width: 340px; max-width: 100%">
+<img loading="lazy" src="img/about2.jpg" alt="Kim und Ruby von hinten am Strand" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 70%; display: block">
+<p style="margin: 16px 0 0; text-align: center; font-family: Caveat, cursive; font-size: 26px; color: #6E5A5C">Ruby &amp; ich</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px">
-<div><img loading="lazy" src="img/k1.jpg" alt="Kundin mit silbernen Ketten" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 16px; object-fit: cover; object-position: center 35%; display: block"><p style="margin: 16px 0 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 19px; line-height: 1.45">„[Ihre Worte zum Schmuck, 1–2 Sätze]“</p><p style="margin: 10px 0 0; font-size: 13px; letter-spacing: 0.06em; color: #6E6162">[Vorname], [Ort]</p></div>
-<div><img loading="lazy" src="img/k2.jpg" alt="Kundin am Strand mit goldenen Fisch-Ohrringen" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 16px; object-fit: cover; object-position: center 30%; display: block"><p style="margin: 16px 0 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 19px; line-height: 1.45">„[Ihre Worte zum Schmuck, 1–2 Sätze]“</p><p style="margin: 10px 0 0; font-size: 13px; letter-spacing: 0.06em; color: #6E6162">[Vorname], [Ort]</p></div>
-<div><img loading="lazy" src="img/k3.jpg" alt="Kundin mit goldener Fisch-Kette" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 16px; object-fit: cover; object-position: center 40%; display: block"><p style="margin: 16px 0 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 19px; line-height: 1.45">„[Ihre Worte zum Schmuck, 1–2 Sätze]“</p><p style="margin: 10px 0 0; font-size: 13px; letter-spacing: 0.06em; color: #6E6162">[Vorname], [Ort]</p></div>
-<div><img loading="lazy" src="img/anhaenger.jpg" alt="Goldene Kette mit rechteckigem Anhänger" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 16px; object-fit: cover; object-position: center; display: block"><p style="margin: 16px 0 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 19px; line-height: 1.45">„[Ihre Worte zum Schmuck, 1–2 Sätze]“</p><p style="margin: 10px 0 0; font-size: 13px; letter-spacing: 0.06em; color: #6E6162">[Vorname], [Ort]</p></div>
 </div>
-</section>
-
-<section id="laeden" style="background: #2A2223; color: #FBF7F6">
-<div style="max-width: 1240px; margin: 0 auto; padding: 96px 40px">
-<p style="margin: 0 0 12px; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #E8B4B6">Hier findest du uns</p>
-<h2 style="margin: 0 0 48px; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 44px">Ruby &amp; me in deiner Nähe</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #4A3E3F; border: 1px solid #4A3E3F; border-radius: 16px; overflow: hidden">
-<div style="background: #2A2223; padding: 32px"><p style="margin: 0; font-size: 20px; font-weight: 500">Haarzimmer</p><p style="margin: 10px 0 24px; font-size: 15px; line-height: 1.6; color: #CDBFC0">Honigsberger Straße 70<br>45472 Mülheim an der Ruhr</p><div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="https://www.instagram.com/haarzimmer_/" style="color: #E8B4B6; font-size: 14px; font-weight: 600">Instagram ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Haarzimmer+Honigsberger+Stra%C3%9Fe+70+45472+M%C3%BClheim+an+der+Ruhr" style="color: #E8B4B6; font-size: 14px; font-weight: 600">Route planen ↗</a></div></div>
-<div style="background: #2A2223; padding: 32px"><p style="margin: 0; font-size: 20px; font-weight: 500">H-Schnitt</p><p style="margin: 10px 0 24px; font-size: 15px; line-height: 1.6; color: #CDBFC0">Duisburger Straße 133<br>45479 Mülheim an der Ruhr</p><div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="https://www.google.com/maps/search/?api=1&amp;query=H-Schnitt+Duisburger+Stra%C3%9Fe+133+45479+M%C3%BClheim+an+der+Ruhr" style="color: #E8B4B6; font-size: 14px; font-weight: 600">Route planen ↗</a></div></div>
-<div style="background: #2A2223; padding: 32px"><p style="margin: 0; font-size: 20px; font-weight: 500">Beautypraxis Wagner</p><p style="margin: 10px 0 24px; font-size: 15px; line-height: 1.6; color: #CDBFC0">Bahnhofstraße 25<br>45525 Hattingen</p><div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="https://www.instagram.com/catrin_wagner/" style="color: #E8B4B6; font-size: 14px; font-weight: 600">Instagram ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Beautypraxis+Wagner+Bahnhofstra%C3%9Fe+25+45525+Hattingen" style="color: #E8B4B6; font-size: 14px; font-weight: 600">Route planen ↗</a></div></div>
+<div style="flex: 1 1 440px; min-width: 0">
+<h2 style="margin: 0 0 20px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 44px">Hallo, ich bin Kim.</h2>
+<p style="margin: 0 0 16px; font-size: 18px; line-height: 1.75; color: #5E4F50">Ruby konnte noch kaum sprechen, aber eines wusste sie genau: Mamas Schmuck ist das Spannendste überhaupt. Und sie war nicht die Einzige, ständig fragten Freundinnen, wo meine Ketten und Ohrringe herkommen.</p>
+<p style="margin: 0 0 16px; font-size: 18px; line-height: 1.75; color: #5E4F50">Irgendwann habe ich nicht mehr nur für mich ausgesucht, sondern für alle, die gefragt haben. So ist Ruby &amp; me entstanden: Ruby, das ist unsere Tochter. Und me, das bin ich.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #5E4F50">Jedes Stück trage und teste ich erst selbst. Nur was mich überzeugt, kommt in die Läden.</p>
+<p style="margin: 24px 0 0; font-family: Caveat, cursive; font-size: 32px; color: #B9676D">– Kim</p>
 </div>
 </div>
 </section>
 
-<section id="ueber" style="max-width: 1240px; margin: 0 auto; padding: 112px 40px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-<img loading="lazy" src="img/about2.jpg" alt="Mama und Ruby von hinten am Strand" style="flex: 1 1 380px; min-width: 0; height: 600px; border-radius: 24px; object-fit: cover; object-position: center 65%; display: block">
-<div style="flex: 1 1 460px; min-width: 0">
-<h2 style="margin: 0 0 24px; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 44px; line-height: 1.15">Wie aus Mamas Schmuck Ruby &amp; me wurde</h2>
-<p style="margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: #5B4F50">Ruby konnte noch kaum sprechen, aber eines wusste sie genau: Mamas Schmuck ist das Spannendste überhaupt. Und sie war nicht die Einzige. Ständig fragten Freundinnen, wo die Ketten und Ohrringe herkommen.</p>
-<p style="margin: 0 0 16px; font-size: 17px; line-height: 1.7; color: #5B4F50">Irgendwann war klar: Wir suchen nicht mehr nur für uns aus, sondern für alle, die gefragt haben. So ist Ruby &amp; me entstanden, benannt nach unserer Tochter Ruby und der Frau dahinter.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #5B4F50">Bis heute wird jedes Stück erst selbst getragen und getestet. Nur was uns überzeugt, kommt in die Läden.</p>
+<section id="kollektion" style="max-width: 1100px; margin: 0 auto; padding: 104px 32px; text-align: center">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 44px">Ein kleiner Einblick</h2>
+<p style="margin: 12px 0 56px; font-size: 17px; color: #6E5A5C">Anfassen und anprobieren kannst du alles in den Läden unten.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 32px">
+<div style="background: #FFFFFF; padding: 12px 12px 44px; box-shadow: 0 10px 28px rgba(59, 47, 48, 0.12); transform: rotate(-2deg); width: 210px"><img loading="lazy" src="img/kette.jpg" alt="Goldene Kette mit Meeresanhänger" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><p style="margin: 12px 0 0; font-family: Caveat, cursive; font-size: 22px">Ketten</p></div>
+<div style="background: #FFFFFF; padding: 12px 12px 44px; box-shadow: 0 10px 28px rgba(59, 47, 48, 0.12); transform: rotate(1.5deg); width: 210px; margin-top: 24px"><img loading="lazy" src="img/ring.jpg" alt="Goldener Ring mit bunter Schrift" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><p style="margin: 12px 0 0; font-family: Caveat, cursive; font-size: 22px">Ringe</p></div>
+<div style="background: #FFFFFF; padding: 12px 12px 44px; box-shadow: 0 10px 28px rgba(59, 47, 48, 0.12); transform: rotate(-1deg); width: 210px"><img loading="lazy" src="img/ohrringe.jpg" alt="Silberne Creolen mit Muschel" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><p style="margin: 12px 0 0; font-family: Caveat, cursive; font-size: 22px">Ohrringe</p></div>
+<div style="background: #FFFFFF; padding: 12px 12px 44px; box-shadow: 0 10px 28px rgba(59, 47, 48, 0.12); transform: rotate(2.5deg); width: 210px; margin-top: 24px"><img loading="lazy" src="img/set.jpg" alt="Silbernes Set" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><p style="margin: 12px 0 0; font-family: Caveat, cursive; font-size: 22px">Sets</p></div>
 </div>
 </section>
 
-<section id="instagram" style="max-width: 1240px; margin: 0 auto; padding: 0 40px 112px; text-align: center">
-<p style="margin: 0 0 12px; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #9A5A60">Neue Stücke, Looks &amp; Läden</p>
-<h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 56px; letter-spacing: -0.01em">@rubyandme.jewelry</h2>
-<p style="margin: 20px auto 0; max-width: 520px; font-size: 17px; line-height: 1.6; color: #5B4F50">Auf Instagram zeigen wir zuerst, was neu ist und wo du es findest.</p>
-<a href="https://www.instagram.com/rubyandme.jewelry" style="display: inline-block; margin-top: 32px; background: #2A2223; color: #FBF7F6; text-decoration: none; padding: 18px 36px; border-radius: 999px; font-size: 15px; font-weight: 500">Folgt uns auf Instagram ↗</a>
-</section>
-
-<section id="haendler" style="max-width: 1240px; margin: 0 auto; padding: 0 40px 112px">
-<div style="background: #F1DCDB; border-radius: 24px; padding: 64px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: space-between">
-<div style="flex: 1 1 420px; min-width: 0">
-<h2 style="margin: 0 0 16px; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 40px">Du hast einen Laden?</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #5B4F50">Wir suchen schöne Orte für Ruby &amp; me. Schreib uns einfach auf Instagram, dann erzählen wir dir, wie das bei uns läuft.</p>
+<section id="laeden" style="background: linear-gradient(135deg, #EB9AA0 0%, #F2B1B1 55%, #F8CAC4 100%)">
+<div style="max-width: 1100px; margin: 0 auto; padding: 96px 32px">
+<h2 style="margin: 0; text-align: center; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 44px; color: #FFFFFF">Hier wohnt mein Schmuck gerade</h2>
+<p style="margin: 12px 0 48px; text-align: center; font-size: 17px; color: #FFFFFF">Schau vorbei, die Ladenbesitzerinnen freuen sich auf dich.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+<div style="background: #FFFFFF; border-radius: 16px; padding: 28px"><p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 500">Haarzimmer</p><p style="margin: 8px 0 20px; font-size: 15px; line-height: 1.6; color: #6E5A5C">Honigsberger Straße 70, 45472 Mülheim an der Ruhr</p><div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="https://www.instagram.com/haarzimmer_/" style="font-size: 15px; font-weight: 600">Instagram →</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Haarzimmer+Honigsberger+Stra%C3%9Fe+70+M%C3%BClheim" style="font-size: 15px; font-weight: 600">Route planen →</a></div></div>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 28px"><p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 500">H-Schnitt</p><p style="margin: 8px 0 20px; font-size: 15px; line-height: 1.6; color: #6E5A5C">Duisburger Straße 133, 45479 Mülheim an der Ruhr</p><div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="https://www.google.com/maps/search/?api=1&amp;query=H-Schnitt+Duisburger+Stra%C3%9Fe+133+M%C3%BClheim" style="font-size: 15px; font-weight: 600">Route planen →</a></div></div>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 28px"><p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; font-weight: 500">Beautypraxis Wagner</p><p style="margin: 8px 0 20px; font-size: 15px; line-height: 1.6; color: #6E5A5C">Bahnhofstraße 25, 45525 Hattingen</p><div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="https://www.instagram.com/catrin_wagner/" style="font-size: 15px; font-weight: 600">Instagram →</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Beautypraxis+Wagner+Bahnhofstra%C3%9Fe+25+Hattingen" style="font-size: 15px; font-weight: 600">Route planen →</a></div></div>
 </div>
-<a href="https://www.instagram.com/rubyandme.jewelry" style="background: #2A2223; color: #FBF7F6; text-decoration: none; padding: 18px 32px; border-radius: 999px; font-size: 15px; font-weight: 500">Auf Instagram schreiben ↗</a>
 </div>
 </section>
 
-<footer style="border-top: 1px solid #E6D9D8">
-<div style="max-width: 1240px; margin: 0 auto; padding: 32px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px; color: #6E6162">
-<span>© Ruby &amp; me</span>
-<span style="display: flex; flex-wrap: wrap; gap: 24px"><a href="https://www.instagram.com/rubyandme.jewelry" style="font-weight: 600">Instagram @rubyandme.jewelry</a><a href="mailto:info@rubyandme.de">info@rubyandme.de</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
+<section style="max-width: 1100px; margin: 0 auto; padding: 96px 32px; text-align: center">
+<p style="margin: 0; font-family: Caveat, cursive; font-size: 34px; color: #B9676D">Neue Stücke gibt’s zuerst auf Instagram</p>
+<a href="https://www.instagram.com/rubyandme.jewelry" style="display: inline-block; margin-top: 20px; border: 1.5px solid #8E4A50; text-decoration: none; padding: 14px 30px; border-radius: 999px; font-size: 16px; font-weight: 600">@rubyandme.jewelry folgen</a>
+</section>
+
+<section id="haendler" style="max-width: 1100px; margin: 0 auto; padding: 0 32px 96px">
+<div style="border: 1.5px dashed #D9A5A8; border-radius: 24px; padding: 56px 40px; text-align: center">
+<h2 style="margin: 0 0 14px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 38px">Du hast einen kleinen Laden?</h2>
+<p style="margin: 0 auto 28px; max-width: 560px; font-size: 17px; line-height: 1.7; color: #5E4F50">Ich suche immer schöne Orte für Ruby &amp; me. Schreib mir einfach auf Instagram, dann trinken wir einen Kaffee und reden drüber.</p>
+<a href="https://www.instagram.com/rubyandme.jewelry" style="display: inline-block; background: #B9676D; color: #FFFFFF; text-decoration: none; padding: 16px 32px; border-radius: 999px; font-size: 16px; font-weight: 600">Schreib mir auf Instagram</a>
 </div>
+</section>
+
+<footer style="text-align: center; padding: 32px; font-size: 13px; color: #6E5A5C; display: flex; flex-wrap: wrap; justify-content: center; gap: 24px">
+<span>Mit Liebe gemacht · Ruby &amp; me</span><a href="https://www.instagram.com/rubyandme.jewelry">Instagram</a><a href="mailto:info@rubyandme.de">info@rubyandme.de</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a>
 </footer>
 </div>
 </body>
